@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime.DUjHZjTj.js";import{RA as t,zA as n}from"./standaloneServices.Cjwy-c_C.js";var r,i=e((()=>{n(),r=t(`preferencesService`)}));export{i as n,r as t};
