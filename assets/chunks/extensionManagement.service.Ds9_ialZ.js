@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime.tkvu1Uhr.js";import{Fj as t,Ij as e}from"./standaloneServices.DiDHL-xX.js";var r,i,a,o,s,c=n((()=>{e(),r=t(`extensionGalleryService`),i=t(`extensionManagementService`),a=t(`IGlobalExtensionEnablementService`),o=t(`IExtensionTipsService`),s=t(`IAllowedExtensionsService`)}));export{a,o as i,r as n,c as o,i as r,s as t};

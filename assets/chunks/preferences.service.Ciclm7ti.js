@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime.tkvu1Uhr.js";import{Fj as t,Ij as e}from"./standaloneServices.DiDHL-xX.js";var r,i=n((()=>{e(),r=t(`preferencesService`)}));export{i as n,r as t};

@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime.tkvu1Uhr.js";import{Fj as t,Ij as e}from"./standaloneServices.DiDHL-xX.js";var r,i=n((()=>{e(),r=t(`hostColorSchemeService`)})),a,o=n((()=>{e(),a=t(`sizeService`)}));export{i,o as n,r,a as t};
